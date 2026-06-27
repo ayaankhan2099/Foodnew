@@ -1,0 +1,106 @@
+:root {
+  --theme-brand: #2b942d;
+  --theme-bg-tint: #e8f5e9;
+  --text-dark: #1e272c;
+  --text-muted: #5a6578;
+  --surface-white: #ffffff;
+}
+
+
+.error-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.error-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 24px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+
+.error-graphic {
+  font-size: 130px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -4px;
+  color: var(--text-dark);
+  margin-bottom: 16px;
+  user-select: none;
+}
+
+.error-container h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+}
+
+.error-message {
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 36px;
+}
+
+
+.error-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.back-btn-primary {
+  background-color: var(--theme-brand);
+  color: #ffffff;
+  border: none;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 14px 28px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.back-btn-primary:hover {
+  background-color: #217323;
+  transform: translateY(-1px);
+}
+
+.back-btn-secondary {
+  background-color: transparent;
+  color: var(--text-dark);
+  border: 2px solid #e2e8f0;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 12px 24px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.back-btn-secondary:hover {
+  background-color: #f7fafc;
+  border-color: var(--text-dark);
+}
+
+@media (max-width: 480px) {
+  .error-graphic {
+    font-size: 90px;
+  }
+  .error-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .error-actions button, 
+  .error-actions a {
+    width: 100%;
+  }
+}

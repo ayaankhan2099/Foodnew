@@ -1,0 +1,200 @@
+/* Imports global clean styles from main page architecture */
+:root {
+  --theme-brand: #2b942d;
+  --theme-brand-light: #4CAF50;
+  --theme-bg-tint: #e8f5e9;
+  --theme-bg-accent: #c8e6c9;
+  --text-dark: #1e272c;
+  --text-muted: #5a6578;
+  --surface-white: #ffffff;
+}
+
+/* Base View Wrappers */
+.contact-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 24px 100px;
+}
+
+.contact-hero {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 60px;
+}
+
+.contact-hero h1 {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: var(--text-dark);
+}
+
+.contact-hero p {
+  color: var(--text-muted);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Split Column Form + Info Panels */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.8fr;
+  gap: 48px;
+  align-items: start;
+}
+
+/* Left Stack Panel Cards */
+.contact-info-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.info-card {
+  background-color: var(--surface-white);
+  border: 1px solid #edf2f7;
+  padding: 24px;
+  border-radius: 16px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+}
+
+.info-icon {
+  font-size: 24px;
+  width: 54px;
+  height: 54px;
+  background-color: var(--theme-bg-tint);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.info-details h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: var(--text-dark);
+}
+
+.info-details p {
+  font-size: 14px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.info-details span {
+  font-size: 12px;
+  color: #a0aec0;
+  display: block;
+  margin-top: 2px;
+}
+
+/* Right Core Entry Form */
+.contact-form-panel {
+  background-color: var(--surface-white);
+  border: 1px solid #edf2f7;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+}
+
+.success-banner {
+  background-color: #def7ec;
+  color: #03543f;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.modern-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-group-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-group-row .form-group {
+  flex: 1;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-group input, 
+.form-group textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 14px;
+  color: var(--text-dark);
+  background-color: #f7fafc;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+  border-color: var(--theme-brand);
+  background-color: var(--surface-white);
+  box-shadow: 0 0 0 3px rgba(43, 148, 45, 0.15);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-submit-btn {
+  background-color: var(--theme-brand);
+  color: white;
+  border: none;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  margin-top: 8px;
+}
+
+.form-submit-btn:hover {
+  background-color: #217323;
+}
+
+.form-submit-btn:active {
+  transform: scale(0.99);
+}
+
+/* Responsiveness Settings */
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-group-row {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .contact-form-panel {
+    padding: 24px;
+  }
+}
